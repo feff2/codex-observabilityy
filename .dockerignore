@@ -1,0 +1,12 @@
+**
+!pyproject.toml
+!uv.lock
+!observatory/*.py
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/tsconfig.json
+!frontend/vite.config.ts
+!frontend/index.html
+!frontend/src/*.vue
+!frontend/src/*.ts
+!frontend/src/*.css

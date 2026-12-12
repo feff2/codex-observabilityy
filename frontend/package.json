@@ -1,0 +1,24 @@
+{
+  "name": "codex-observability",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vue-tsc --noEmit && vite build",
+    "lint": "eslint \"src/**/*.{ts,vue}\" vite.config.ts"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^0.555.0",
+    "uplot": "^1.6.32",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^7.3.0",
+    "vue-tsc": "^3.2.0"
+  }
+}
